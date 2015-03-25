@@ -9,5 +9,13 @@ Source: <https://css-tricks.com/almanac/properties/o/outline/>
 ## Example
 
     p {
+        width: 260px;
+        padding: 10px;
         outline: 1px dashed red;
     }
+
+
+
+## Sources
+* <http://www.w3schools.com/cssref/pr_outline.asp>
+* <https://css-tricks.com/almanac/properties/o/outline/>
