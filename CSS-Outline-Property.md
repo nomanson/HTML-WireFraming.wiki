@@ -5,3 +5,9 @@
 >It's not a part of the box model, so it won't effect the position of the element or adjacent elements<
 
 Source: <https://css-tricks.com/almanac/properties/o/outline/>
+
+## Example
+
+    p {
+        outline: 1px dashed red;
+    }
